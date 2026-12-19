@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Paprika187 🍕
 
-<!--
-**Paprika187/Paprika187** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · Diving into Zig
 
-Here are some ideas to get you started:
+> Sup! Building with Python and TypeScript. Mostly Lua. Native Italian, fluent Arabic. ⌨️ 🌌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- APIs
+- CSS
+- 🔭 Currently building a side project that keeps growing
+- 📍 Based in Nanjing, China
+- 🌱 Learning Slovak and French
+- 💬 Ask me about Linux
+- `Lua`
+- `TypeScript`
+- `Elixir`
+- `Python & PyTorch`
+- `C#`
+- `Rust & Linux`
+- ⚡ I read changelogs for fun.
+
+_Always happy to talk shop._
